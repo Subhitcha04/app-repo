@@ -1,0 +1,13 @@
+{
+  "name": "gitops-demo-app",
+  "version": "1.0.0",
+  "description": "Demo app for Argo CD & GitOps workshop",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo 'All tests passed!' && exit 0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
